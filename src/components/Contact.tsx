@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Mail, Linkedin, Github, Instagram, Phone, Globe } from "lucide-react";
+import { Mail, Linkedin, Github, Instagram, Globe } from "lucide-react";
 
 const links = [
   { icon: Mail, label: "sanvideep2112@gmail.com", href: "mailto:sanvideep2112@gmail.com" },
@@ -9,7 +9,6 @@ const links = [
   { icon: Linkedin, label: "LinkedIn / sanvi-deep", href: "https://www.linkedin.com/in/sanvi-deep" },
   { icon: Github, label: "GitHub / Sanvideep", href: "https://github.com/Sanvideep" },
   { icon: Instagram, label: "Instagram / sanvi_deep", href: "https://instagram.com/sanvi_deep" },
-  { icon: Phone, label: "+91 98711 41397", href: "tel:+919871141397" },
 ];
 
 export default function Contact() {
@@ -39,14 +38,14 @@ export default function Contact() {
               a note. I reply faster than my DMs suggest.
             </p>
 
-            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            <div className="flex flex-wrap justify-center gap-3">
               {links.map((l) => (
                 <a
                   key={l.label}
                   href={l.href}
                   target={l.href.startsWith("http") ? "_blank" : undefined}
                   rel={l.href.startsWith("http") ? "noreferrer" : undefined}
-                  className="group flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.02] p-5 hover:bg-white/[0.06] hover:border-white/30 transition"
+                  className="group flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.02] p-5 hover:bg-white/[0.06] hover:border-white/30 transition w-full sm:w-[calc(50%-0.375rem)] lg:w-[calc(33.333%-0.5rem)]"
                 >
                   <l.icon className="w-5 h-5 text-white/60 group-hover:text-neon-pink transition" strokeWidth={1.5} />
                   <span className="font-mono text-sm text-white/80 group-hover:text-white truncate">
